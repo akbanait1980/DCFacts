@@ -1,0 +1,191 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Initialize project structure and configuration": [
+      {
+        "executionId": "27d1a01f-313b-4e41-b8c0-1a7ad93cc8d8",
+        "chatSessionId": "sess_5cf5cdfe-6912-40dc-befe-e356ef828a54",
+        "timestamp": 1785038888499
+      },
+      {
+        "executionId": "27d1a01f-313b-4e41-b8c0-1a7ad93cc8d8",
+        "chatSessionId": "sess_5cf5cdfe-6912-40dc-befe-e356ef828a54",
+        "timestamp": 1785040997170
+      }
+    ],
+    "2.1 Write `public/static/facts.json` with at least 10 distinct Washington DC facts": [
+      {
+        "executionId": "27d1a01f-313b-4e41-b8c0-1a7ad93cc8d8",
+        "chatSessionId": "sess_5cf5cdfe-6912-40dc-befe-e356ef828a54",
+        "timestamp": 1785038889748
+      },
+      {
+        "executionId": "27d1a01f-313b-4e41-b8c0-1a7ad93cc8d8",
+        "chatSessionId": "sess_5cf5cdfe-6912-40dc-befe-e356ef828a54",
+        "timestamp": 1785038906765
+      },
+      {
+        "executionId": "27d1a01f-313b-4e41-b8c0-1a7ad93cc8d8",
+        "chatSessionId": "sess_5cf5cdfe-6912-40dc-befe-e356ef828a54",
+        "timestamp": 1785039208635
+      }
+    ],
+    "3.1 Write `server.js` using only the built-in `http`, `fs`, and `path` modules": [
+      {
+        "executionId": "27d1a01f-313b-4e41-b8c0-1a7ad93cc8d8",
+        "chatSessionId": "sess_5cf5cdfe-6912-40dc-befe-e356ef828a54",
+        "timestamp": 1785038891268
+      },
+      {
+        "executionId": "27d1a01f-313b-4e41-b8c0-1a7ad93cc8d8",
+        "chatSessionId": "sess_5cf5cdfe-6912-40dc-befe-e356ef828a54",
+        "timestamp": 1785039212751
+      },
+      {
+        "executionId": "27d1a01f-313b-4e41-b8c0-1a7ad93cc8d8",
+        "chatSessionId": "sess_5cf5cdfe-6912-40dc-befe-e356ef828a54",
+        "timestamp": 1785040767355
+      }
+    ],
+    "4. Checkpoint — Server foundation verified": [
+      {
+        "executionId": "27d1a01f-313b-4e41-b8c0-1a7ad93cc8d8",
+        "chatSessionId": "sess_5cf5cdfe-6912-40dc-befe-e356ef828a54",
+        "timestamp": 1785038891763
+      }
+    ],
+    "5.1 Implement `loadFacts()` in `public/static/app.js`": [
+      {
+        "executionId": "27d1a01f-313b-4e41-b8c0-1a7ad93cc8d8",
+        "chatSessionId": "sess_5cf5cdfe-6912-40dc-befe-e356ef828a54",
+        "timestamp": 1785038892551
+      },
+      {
+        "executionId": "27d1a01f-313b-4e41-b8c0-1a7ad93cc8d8",
+        "chatSessionId": "sess_5cf5cdfe-6912-40dc-befe-e356ef828a54",
+        "timestamp": 1785039215265
+      },
+      {
+        "executionId": "27d1a01f-313b-4e41-b8c0-1a7ad93cc8d8",
+        "chatSessionId": "sess_5cf5cdfe-6912-40dc-befe-e356ef828a54",
+        "timestamp": 1785040771353
+      }
+    ],
+    "6.1 Implement `selectRandomFact(facts, currentIndex)` in `public/static/app.js`": [
+      {
+        "executionId": "27d1a01f-313b-4e41-b8c0-1a7ad93cc8d8",
+        "chatSessionId": "sess_5cf5cdfe-6912-40dc-befe-e356ef828a54",
+        "timestamp": 1785038894421
+      },
+      {
+        "executionId": "27d1a01f-313b-4e41-b8c0-1a7ad93cc8d8",
+        "chatSessionId": "sess_5cf5cdfe-6912-40dc-befe-e356ef828a54",
+        "timestamp": 1785039218499
+      },
+      {
+        "executionId": "27d1a01f-313b-4e41-b8c0-1a7ad93cc8d8",
+        "chatSessionId": "sess_5cf5cdfe-6912-40dc-befe-e356ef828a54",
+        "timestamp": 1785040775334
+      }
+    ],
+    "7.1 Implement `renderFact(fact, state)` in `public/static/app.js`": [
+      {
+        "executionId": "27d1a01f-313b-4e41-b8c0-1a7ad93cc8d8",
+        "chatSessionId": "sess_5cf5cdfe-6912-40dc-befe-e356ef828a54",
+        "timestamp": 1785038895437
+      },
+      {
+        "executionId": "27d1a01f-313b-4e41-b8c0-1a7ad93cc8d8",
+        "chatSessionId": "sess_5cf5cdfe-6912-40dc-befe-e356ef828a54",
+        "timestamp": 1785040790902
+      },
+      {
+        "executionId": "27d1a01f-313b-4e41-b8c0-1a7ad93cc8d8",
+        "chatSessionId": "sess_5cf5cdfe-6912-40dc-befe-e356ef828a54",
+        "timestamp": 1785040984258
+      }
+    ],
+    "7.4 Implement `toggleSourcePanel(fact, state)` in `public/static/app.js`": [
+      {
+        "executionId": "27d1a01f-313b-4e41-b8c0-1a7ad93cc8d8",
+        "chatSessionId": "sess_5cf5cdfe-6912-40dc-befe-e356ef828a54",
+        "timestamp": 1785038896553
+      },
+      {
+        "executionId": "27d1a01f-313b-4e41-b8c0-1a7ad93cc8d8",
+        "chatSessionId": "sess_5cf5cdfe-6912-40dc-befe-e356ef828a54",
+        "timestamp": 1785040997928
+      }
+    ],
+    "8.1 Implement `navigateNext(state)` in `public/static/app.js`": [
+      {
+        "executionId": "27d1a01f-313b-4e41-b8c0-1a7ad93cc8d8",
+        "chatSessionId": "sess_5cf5cdfe-6912-40dc-befe-e356ef828a54",
+        "timestamp": 1785038897899
+      }
+    ],
+    "9.1 Implement `init()` in `public/static/app.js`": [
+      {
+        "executionId": "27d1a01f-313b-4e41-b8c0-1a7ad93cc8d8",
+        "chatSessionId": "sess_5cf5cdfe-6912-40dc-befe-e356ef828a54",
+        "timestamp": 1785038898386
+      }
+    ],
+    "10.1 Write `public/index.html`": [
+      {
+        "executionId": "27d1a01f-313b-4e41-b8c0-1a7ad93cc8d8",
+        "chatSessionId": "sess_5cf5cdfe-6912-40dc-befe-e356ef828a54",
+        "timestamp": 1785038899478
+      }
+    ],
+    "10.2 Write `public/static/styles.css`": [
+      {
+        "executionId": "27d1a01f-313b-4e41-b8c0-1a7ad93cc8d8",
+        "chatSessionId": "sess_5cf5cdfe-6912-40dc-befe-e356ef828a54",
+        "timestamp": 1785038899815
+      }
+    ],
+    "11.1 Add the default `public/static/images/capitol-hill.jpg` image and any per-fact images referenced in `facts.json`": [
+      {
+        "executionId": "27d1a01f-313b-4e41-b8c0-1a7ad93cc8d8",
+        "chatSessionId": "sess_5cf5cdfe-6912-40dc-befe-e356ef828a54",
+        "timestamp": 1785038900413
+      }
+    ],
+    "12. Final checkpoint — Full integration verified": [
+      {
+        "executionId": "27d1a01f-313b-4e41-b8c0-1a7ad93cc8d8",
+        "chatSessionId": "sess_5cf5cdfe-6912-40dc-befe-e356ef828a54",
+        "timestamp": 1785038901397
+      }
+    ],
+    "2. Create the `facts.json` data store": [
+      {
+        "executionId": "27d1a01f-313b-4e41-b8c0-1a7ad93cc8d8",
+        "chatSessionId": "sess_5cf5cdfe-6912-40dc-befe-e356ef828a54",
+        "timestamp": 1785039209393
+      }
+    ],
+    "3. Implement the Node.js HTTP server": [
+      {
+        "executionId": "27d1a01f-313b-4e41-b8c0-1a7ad93cc8d8",
+        "chatSessionId": "sess_5cf5cdfe-6912-40dc-befe-e356ef828a54",
+        "timestamp": 1785040768126
+      }
+    ],
+    "5. Implement fact loading and validation (`public/static/app.js` — `loadFacts` module)": [
+      {
+        "executionId": "27d1a01f-313b-4e41-b8c0-1a7ad93cc8d8",
+        "chatSessionId": "sess_5cf5cdfe-6912-40dc-befe-e356ef828a54",
+        "timestamp": 1785040771666
+      }
+    ],
+    "6. Implement random fact selection (`selectRandomFact`)": [
+      {
+        "executionId": "27d1a01f-313b-4e41-b8c0-1a7ad93cc8d8",
+        "chatSessionId": "sess_5cf5cdfe-6912-40dc-befe-e356ef828a54",
+        "timestamp": 1785040776828
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DC Facts</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <main class="app-container">
+    <div id="error-message" class="error-message hidden" role="alert"></div>
+
+    <div id="skip-banner" class="skip-banner hidden" role="status"></div>
+
+    <div id="fact-card" class="fact-card" role="region" aria-label="Fact card">
+      <p id="fact-text" class="fact-text"></p>
+    </div>
+
+    <div
+      id="source-panel"
+      class="source-panel hidden"
+      aria-live="polite"
+      aria-label="Fact sources"
+    >
+      <ul id="source-list" class="source-list"></ul>
+    </div>
+
+    <button id="next-btn" class="next-btn" type="button" aria-label="Next fact">
+      Next
+    </button>v
+
+    <footer class="credits">
+      <p>
+        DC Facts &mdash; built with vanilla JavaScript &amp; Node.js<br />
+        Facts sourced from the Library of Congress, National Park Service, Smithsonian Institution, and U.S. National Archives.<br />
+        <a href="https://github.com/akbanait1980/DCFacts" target="_blank" rel="noopener">View on GitHub</a>
+      </p>
+    </footer>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

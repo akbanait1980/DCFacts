@@ -1,0 +1,159 @@
+{
+  "facts": [
+    {
+      "id": "dc-001",
+      "text": "Washington DC was established as the nation's capital by the Residence Act of 1790, signed by President George Washington, and became the permanent seat of the U.S. government on June 11, 1800.",
+      "sources": [
+        {
+          "title": "Residence Act of 1790 — Library of Congress",
+          "url": "https://www.loc.gov/rr/program/bib/ourdocs/Residence.html"
+        },
+        {
+          "title": "History of Washington DC — Architect of the Capitol",
+          "url": "https://www.aoc.gov/explore-capitol-hill/history"
+        }
+      ],
+      "image": "images/dc-capitol.jpg"
+    },
+    {
+      "id": "dc-002",
+      "text": "The White House has 132 rooms, 35 bathrooms, 28 fireplaces, 8 staircases, and 3 elevators. It has been the official residence of every U.S. president since John Adams in 1800.",
+      "sources": [
+        {
+          "title": "White House Facts — WhiteHouse.gov",
+          "url": "https://www.whitehouse.gov/about-the-white-house/the-white-house/"
+        }
+      ],
+      "image": "images/white-house.jpg"
+    },
+    {
+      "id": "dc-003",
+      "text": "The Washington Monument, completed in 1884, stands 555 feet 5⅛ inches tall and was the tallest structure in the world at the time of its completion. You can spot a color change about one-third of the way up where construction paused for over 20 years.",
+      "sources": [
+        {
+          "title": "Washington Monument — National Park Service",
+          "url": "https://www.nps.gov/wamo/index.htm"
+        }
+      ],
+      "image": "images/washington-monument.jpg"
+    },
+    {
+      "id": "dc-004",
+      "text": "Washington DC is not part of any U.S. state. It is a federal district created by Article I, Section 8 of the U.S. Constitution specifically to serve as the seat of the national government, separate from any state's jurisdiction.",
+      "sources": [
+        {
+          "title": "U.S. Constitution, Article I, Section 8 — Congress.gov",
+          "url": "https://constitution.congress.gov/browse/article-1/section-8/"
+        },
+        {
+          "title": "DC Statehood Background — DC.gov",
+          "url": "https://statehood.dc.gov/page/background"
+        }
+      ]
+    },
+    {
+      "id": "dc-004b",
+      "text": "Washington DC covers an area of 68.34 square miles, making it one of the smallest capital cities by area among major world democracies. It was originally surveyed as a 10-mile square diamond straddling the Potomac River.",
+      "sources": [
+        {
+          "title": "District of Columbia — U.S. Census Bureau, Geographic Profile"
+        },
+        {
+          "title": "Bowling, Kenneth R. The Creation of Washington, D.C. George Mason University Press, 1991."
+        }
+      ]
+    },
+    {
+      "id": "dc-005",
+      "text": "The National Mall is approximately 1.9 miles long and stretches from the Lincoln Memorial to the U.S. Capitol. It hosts more than 3,000 events per year, including concerts, demonstrations, and festivals, attracting tens of millions of visitors annually.",
+      "sources": []
+    },
+    {
+      "id": "dc-006",
+      "text": "The Library of Congress is the largest library in the world, holding more than 173 million items in its collections, including books, recordings, photographs, maps, and manuscripts. It was established in 1800 and originally housed in the U.S. Capitol.",
+      "sources": [
+        {
+          "title": "About the Library of Congress",
+          "url": "https://www.loc.gov/about/"
+        }
+      ]
+    },
+    {
+      "id": "dc-007",
+      "text": "The Smithsonian Institution, headquartered in Washington DC, is the world's largest museum and research complex. It comprises 19 museums, 21 libraries, 9 research centers, and a zoo, and admission to all DC museums is free.",
+      "sources": [
+        {
+          "title": "Smithsonian Institution — About",
+          "url": "https://www.si.edu/about"
+        }
+      ]
+    },
+    {
+      "id": "dc-007b",
+      "text": "The Smithsonian's National Zoo in Washington DC, founded in 1889, spans 163 acres and is home to more than 2,700 animals representing 390 species. Its most famous residents have historically been giant pandas on loan from China.",
+      "sources": [
+        {
+          "title": "Smithsonian's National Zoo and Conservation Biology Institute — official fact sheet, 2023"
+        },
+        {
+          "title": "Brinkley, Douglas. The Wilderness Warrior. HarperCollins, 2009, pp. 214–216."
+        }
+      ]
+    },
+    {
+      "id": "dc-008",
+      "text": "Washington DC residents did not have the right to vote in presidential elections until 1964, when the 23rd Amendment to the U.S. Constitution was ratified, granting the District electoral votes in the Electoral College.",
+      "sources": [
+        {
+          "title": "23rd Amendment — U.S. National Archives",
+          "url": "https://www.archives.gov/milestone-documents/23rd-amendment"
+        }
+      ]
+    },
+    {
+      "id": "dc-009",
+      "text": "The Cherry Blossom Festival in Washington DC celebrates the gift of 3,000 Yoshino cherry trees donated by Mayor Yukio Ozaki of Tokyo to the city in 1912 as a symbol of friendship between the United States and Japan.",
+      "sources": [
+        {
+          "title": "National Cherry Blossom Festival — History",
+          "url": "https://nationalcherryblossomfestival.org/the-cherry-trees/history/"
+        },
+        {
+          "title": "Cherry Blossom Trees — National Park Service",
+          "url": "https://www.nps.gov/subjects/cherryblossom/history-of-the-cherry-trees.htm"
+        }
+      ]
+    },
+    {
+      "id": "dc-010",
+      "text": "The Lincoln Memorial, dedicated in 1922, features a 19-foot-tall marble statue of Abraham Lincoln. The memorial's design was inspired by the Parthenon in Athens, Greece, and its 36 columns represent the number of states in the Union at the time of Lincoln's death.",
+      "sources": [
+        {
+          "title": "Lincoln Memorial — National Park Service",
+          "url": "https://www.nps.gov/linc/index.htm"
+        }
+      ]
+    },
+    {
+      "id": "dc-011",
+      "text": "Washington DC has no skyscrapers because the Height of Buildings Act of 1910 limits the maximum height of buildings to 130 feet on Pennsylvania Avenue and 110 feet on most other streets, keeping sightlines to federal monuments unobstructed.",
+      "sources": [
+        {
+          "title": "Height of Buildings Act — DC Office of Planning",
+          "url": "https://planning.dc.gov/page/height-act"
+        }
+      ]
+    },
+    {
+      "id": "dc-012",
+      "text": "The United States Capitol Building sits atop Capitol Hill and has a cast-iron dome that weighs approximately 8.9 million pounds. Construction of the dome continued during the Civil War as a symbol of national unity.",
+      "sources": [
+        {
+          "title": "The Capitol Dome — Architect of the Capitol",
+          "url": "https://www.aoc.gov/explore-capitol-hill/buildings-grounds/capitol-building/capitol-dome"
+        }
+      ],
+      "image": "images/capitol-hill.jpg"
+    }
+  ]
+}
