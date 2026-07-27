@@ -189,6 +189,83 @@ body::before {
 }
 
 /* ---------------------------------------------------------------------------
+   Square analog clock (top-left corner)
+--------------------------------------------------------------------------- */
+.clock {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  z-index: 1000;
+  width: 100px;
+  height: 100px;
+  background: rgba(0, 0, 0, 0.75);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.clock-face {
+  position: relative;
+  width: 80px;
+  height: 80px;
+}
+
+.clock-number {
+  position: absolute;
+  font-family: var(--font-ui);
+  font-size: 0.6rem;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.clock-number.n12 { top: 0; left: 50%; transform: translateX(-50%); }
+.clock-number.n3  { top: 50%; right: 0; transform: translateY(-50%); }
+.clock-number.n6  { bottom: 0; left: 50%; transform: translateX(-50%); }
+.clock-number.n9  { top: 50%; left: 0; transform: translateY(-50%); }
+
+.hand {
+  position: absolute;
+  bottom: 50%;
+  left: 50%;
+  transform-origin: bottom center;
+  border-radius: 2px;
+}
+
+.hour-hand {
+  width: 3px;
+  height: 22px;
+  background: #ffffff;
+  margin-left: -1.5px;
+}
+
+.minute-hand {
+  width: 2px;
+  height: 30px;
+  background: #cccccc;
+  margin-left: -1px;
+}
+
+.second-hand {
+  width: 1px;
+  height: 34px;
+  background: #ff4444;
+  margin-left: -0.5px;
+}
+
+.clock-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 6px;
+  height: 6px;
+  background: #ffffff;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* ---------------------------------------------------------------------------
    Utility
 --------------------------------------------------------------------------- */
 .hidden {

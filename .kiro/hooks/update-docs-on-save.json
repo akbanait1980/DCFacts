@@ -1,0 +1,14 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Update Docs on File Save",
+      "trigger": "PostFileSave",
+      "description": "Prompts the agent to update project documentation when a file is modified and saved",
+      "action": {
+        "type": "agent",
+        "prompt": "A file was just saved with changes. Review the project's documentation (e.g., README.md) and update it if the changes affect documented behavior, APIs, configuration, or project structure. Only update docs if something meaningful changed that impacts documentation accuracy."
+      }
+    }
+  ]
+}

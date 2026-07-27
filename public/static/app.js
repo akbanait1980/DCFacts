@@ -414,14 +414,53 @@ async function init() {
 }
 
 // ---------------------------------------------------------------------------
+// Clock  — square analog clock in top-left corner
+// ---------------------------------------------------------------------------
+
+/**
+ * Update the clock hands to reflect the current time.
+ * Called once per second via setInterval.
+ */
+function updateClock() {
+  const now = new Date();
+  const seconds = now.getSeconds();
+  const minutes = now.getMinutes();
+  const hours = now.getHours() % 12;
+
+  const secondDeg = seconds * 6;           // 360 / 60
+  const minuteDeg = minutes * 6 + seconds * 0.1;  // 360/60 + smooth offset
+  const hourDeg = hours * 30 + minutes * 0.5;     // 360/12 + smooth offset
+
+  const hourHand = document.getElementById('hour-hand');
+  const minuteHand = document.getElementById('minute-hand');
+  const secondHand = document.getElementById('second-hand');
+
+  if (hourHand) hourHand.style.transform = 'rotate(' + hourDeg + 'deg)';
+  if (minuteHand) minuteHand.style.transform = 'rotate(' + minuteDeg + 'deg)';
+  if (secondHand) secondHand.style.transform = 'rotate(' + secondDeg + 'deg)';
+}
+
+/**
+ * Start the clock — update immediately, then every second.
+ */
+function startClock() {
+  updateClock();
+  setInterval(updateClock, 1000);
+}
+
+// ---------------------------------------------------------------------------
 // Bootstrap — run init when the DOM is ready
 // ---------------------------------------------------------------------------
 
 if (typeof document !== 'undefined') {
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init);
+    document.addEventListener('DOMContentLoaded', function () {
+      init();
+      startClock();
+    });
   } else {
     init();
+    startClock();
   }
 }
 
@@ -437,6 +476,8 @@ if (typeof module !== 'undefined' && module.exports) {
     toggleSourcePanel,
     navigateNext,
     init,
+    updateClock,
+    startClock,
     DEFAULT_BG_IMAGE,
     MAX_ID_LENGTH,
     MAX_TEXT_LENGTH,

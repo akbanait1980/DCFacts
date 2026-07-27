@@ -7,6 +7,20 @@
   <link rel="stylesheet" href="/static/styles.css" />
 </head>
 <body>
+  <!-- Square analog clock (top-left corner) -->
+  <div class="clock" aria-label="Analog clock" role="img">
+    <div class="clock-face">
+      <span class="clock-number n12">12</span>
+      <span class="clock-number n3">3</span>
+      <span class="clock-number n6">6</span>
+      <span class="clock-number n9">9</span>
+      <div class="hand hour-hand" id="hour-hand"></div>
+      <div class="hand minute-hand" id="minute-hand"></div>
+      <div class="hand second-hand" id="second-hand"></div>
+      <div class="clock-center"></div>
+    </div>
+  </div>
+
   <main class="app-container">
     <div id="error-message" class="error-message hidden" role="alert"></div>
 

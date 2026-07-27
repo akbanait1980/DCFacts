@@ -1,0 +1,14 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Update Docs on File Delete",
+      "trigger": "PostFileDelete",
+      "description": "Prompts the agent to update project documentation when a file is deleted",
+      "action": {
+        "type": "agent",
+        "prompt": "A file was just deleted from the project. Review the project's documentation (e.g., README.md) and update it to remove references to the deleted file, update any file/folder listings, and ensure the docs remain accurate."
+      }
+    }
+  ]
+}

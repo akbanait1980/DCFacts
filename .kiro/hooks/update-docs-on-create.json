@@ -1,0 +1,14 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Update Docs on File Create",
+      "trigger": "PostFileCreate",
+      "description": "Prompts the agent to update project documentation when a new file is created",
+      "action": {
+        "type": "agent",
+        "prompt": "A new file was just created in the project. Review the project's documentation (e.g., README.md) and update it to reflect this new file — add it to any file/folder listings, describe its purpose if clear from context, and ensure the docs stay accurate and up to date."
+      }
+    }
+  ]
+}
